@@ -103,6 +103,9 @@ Structure
   * 改变图层顺序
   * 只显示鼠标附近的图形
   * globalCompositeOperation
+  * CanvasLayer示例
+  * 例子图层
+  * CanvasTileLayer示例
   * 热力图
   * 点聚合
 * 交互  

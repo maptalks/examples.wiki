@@ -1,6 +1,3 @@
-Welcome to the maptalks-demo wiki!
-
-Structure
 # 大类
 
 * 地图
@@ -17,7 +14,7 @@ Structure
 * 插件开发
 
 
-# 具体分类
+# demo详细列表
 * 地图
   * 显示
   * 设置倾斜和旋转

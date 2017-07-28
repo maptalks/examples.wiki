@@ -157,3 +157,9 @@ Structure
   * 用JSON复制Layer
   * 用JSON复制Geometry
 * 插件开发
+  * HelloLayer
+  * HelloLayer交互绘制
+  * HelloLayer动画图层
+  * 创建新的控件
+  * 创建新的UI组件
+  * 创建地图工具

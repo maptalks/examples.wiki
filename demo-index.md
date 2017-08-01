@@ -122,6 +122,9 @@
   * 用鼠标选择图形
   * 修改鼠标悬停图形的样式
   * 鼠标是否在图形内
+  * 连接Panel与geometry
+  * 连接UIMarker与geometry
+  * 连接Panel与Panel
 * 动画
   * 飞行到指定地点
   * 点的动画

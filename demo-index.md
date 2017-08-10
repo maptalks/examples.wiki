@@ -148,6 +148,7 @@
   * 自定义弹出信息窗样式
   * Toolbar控件
   * Panel控件
+  * Overview控件(修改边框和按钮样式)
   * 控件的显示和隐藏
 * 序列化
   * GeoJSON转化为Geometry

@@ -35,8 +35,8 @@
   * Vector Tile底图
   * ArcGIS底图
   * LOD和自定义瓦片系统  
-  * CSS filter
   * 设置瓦片地图透明度
+  * fragment shader
   * 只显示行政区范围内瓦片
   * 百度投影地图
   * 天地图EPSG:4326投影地图

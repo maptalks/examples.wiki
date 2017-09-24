@@ -97,6 +97,8 @@
   * 设置图层透明度
   * 图层置顶或置底
   * 改变图层顺序
+  * 图层遮罩
+  * 根据条件查询图形
   * 只显示鼠标附近的图形
   * globalCompositeOperation
   * CanvasLayer示例

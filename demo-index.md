@@ -37,11 +37,11 @@
   * LOD和自定义瓦片系统  
   * 设置瓦片地图透明度
   * fragment shader
-  * 只显示行政区范围内瓦片
+  * 只显示指定范围内的瓦片
   * 天地图EPSG:4326投影地图
-  * 百度投影地图
   * IDENTITY投影底图
   * Proj4JS自定义投影
+  * 百度投影地图
 * 图形
   * Marker
   * LineString

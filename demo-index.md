@@ -50,8 +50,7 @@
   * MultiPoint
   * MultiLineString
   * MultiPolygon
-  * 矩形
-  * 圆形, 椭圆和扇形
+  * 矩形, 圆形, 椭圆和扇形
   * 圆弧和贝塞尔曲线
   * Label
   * TextBox
